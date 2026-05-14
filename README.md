@@ -1,11 +1,15 @@
 <h1 align="center">Hi 👋, I'm Rishi</h1>
 
 <h3 align="center">
-AI & ML Student | Aspiring Software Developer | Data Enthusiast
+Frontend & AI/ML Enthusiast | Aspiring Software Developer | AI & ML Student
 </h3>
 
 <p align="center">
-Passionate about building smart solutions using AI, programming, data analytics, and modern technologies 🚀
+Passionate about building smart solutions using AI, software development, data analytics, and modern technologies 🚀
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=rishizz709&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
 </p>
 
 ---
@@ -13,12 +17,12 @@ Passionate about building smart solutions using AI, programming, data analytics,
 ## 👨‍🎓 About Me
 
 - 🎓 2nd Year B.Tech AIML Student at Aditya University
-- 💻 Interested in Artificial Intelligence & Machine Learning
-- 🧠 Strong knowledge in Data Structures & Problem Solving
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 💻 Frontend & Backend Development Enthusiast
 - 📊 Efficient in Power BI and Data Analytics
-- 🚀 Exploring AI tools, Python, and Modern Technologies
-- 🌱 Continuously improving technical and communication skills
-- 🎯 Goal: To become a skilled AI Engineer & Software Developer
+- 🧠 Strong in Data Structures & Problem Solving
+- 🚀 Exploring Real-World AI & ML Projects
+- 🌱 Learning Model Deployment and Advanced Development
 
 ---
 
@@ -40,7 +44,7 @@ Passionate about building smart solutions using AI, programming, data analytics,
 
 </p>
 
-⭐ Active in competitive programming with strong HackerRank badges and consistent coding practice.
+⭐ Active in competitive programming with strong coding profiles and consistent problem-solving practice.
 
 ---
 
@@ -51,50 +55,94 @@ Passionate about building smart solutions using AI, programming, data analytics,
 
 ---
 
-## 🛠️ Tech Stack
+# 💻 Tech Stack
 
-### Programming Languages
+## 🌐 Frontend Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p align="left">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+
+</p>
+
+---
+
+## ⚙️ Backend / Programming
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+</p>
 
 ---
 
-### Technologies & Tools
+## 🤖 Machine Learning & Data
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<p align="left">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=orange"/>
 
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<img src="https://img.shields.io/badge/Data_Analysis-0A66C2?style=for-the-badge"/>
 
----
+<img src="https://img.shields.io/badge/Data_Structures_&_Algorithms-00599C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Model_Deployment-FF6F00?style=for-the-badge"/>
+
+</p>
+
+## 🧠 Skills & Domains
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Power_BI-0A192F?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
+
+<img src="https://img.shields.io/badge/Machine_Learning-0A192F?style=for-the-badge&logo=tensorflow&logoColor=FF6F00"/>
+
+<img src="https://img.shields.io/badge/Data_Analysis-0A192F?style=for-the-badge&logo=googleanalytics&logoColor=4FC3F7"/>
+
+</p>
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Data_Structures_&_Algorithms-0A192F?style=for-the-badge&logo=codeforces&logoColor=4FC3F7"/>
+
+<img src="https://img.shields.io/badge/Backend_Development-0A192F?style=for-the-badge&logo=serverfault&logoColor=FFFFFF"/>
+
+<img src="https://img.shields.io/badge/Frontend_Development-0A192F?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+
+<img src="https://img.shields.io/badge/Model_Deployment-0A192F?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+
+</p>
 
 ## 🚀 Currently Exploring
 
-- Artificial Intelligence
-- Machine Learning
-- Python Development
+- Real ML Projects
+- Model Deployment
+- Backend Development
 - Power BI Dashboards
 - Data Structures & Algorithms
 - Competitive Programming
+- AI Tools & Automation
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishizz709&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishizz709&layout=compact&theme=tokyonight)
-
----
 
 ## 🔥 GitHub Contribution Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rishizz709&theme=tokyonight)
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=rishizz709&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
 
@@ -116,4 +164,4 @@ Passionate about building smart solutions using AI, programming, data analytics,
 
 ## ✨ Career Objective
 
-Motivated AIML student passionate about AI, software development, data analytics, and problem solving, seeking opportunities to apply technical skills in real-world projects and continuously grow as a software professional.
+Motivated AI & ML student passionate about software development, AI technologies, backend systems, frontend development, data analytics, and problem solving, seeking opportunities to apply technical skills in real-world projects and continuously grow as a software professional.
