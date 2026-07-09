@@ -16,7 +16,7 @@ Passionate about building smart solutions using AI, software development, data a
 
 ## 👨‍🎓 About Me
 
-- 🎓 2nd Year B.Tech AIML Student at Aditya University
+- 🎓 3rd Year B.Tech AIML Student at Aditya University
 - 🤖 Interested in Artificial Intelligence & Machine Learning
 - 💻 Frontend & Backend Development Enthusiast
 - 📊 Efficient in Power BI and Data Analytics
